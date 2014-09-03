@@ -13,4 +13,4 @@
 * `centinel/buildozer.spec` contains the various config vars 
   for building the android app.
 * `centinel/main.py` contains the android UI code.
-  
+* Adding requests seems to crash the build on OSX. Removing it for now.
