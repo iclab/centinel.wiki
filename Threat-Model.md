@@ -21,8 +21,11 @@ I don't have a great grasp of how governments view censorship measurements, so w
 Also, is there an updated site that has info about the capabilities of different censors? I know that the ONI is over, but are their measurements recent enough to be applicable?
 
 * China:
-   * _political_: government will actively try to stop censorship measurement. If easy technical solutions are available, i.e. block a single URL, then the censor will do it and otherwise they may knock on doors
-   * _technical_: censor uses DPI across all streams and does DNS response injection (regex based) and TCP RST injection. If we get big enough and our protocol is identifiable, they have the resources to block us.
+   * _censorship_: government is likely to actively try to stop/perturb censorship measurement. The Great Firewall (GFW) is already difficult to measure because a) they use RSTs for blocking and b) they retain some state from previous connections so it can be difficult to tell whether a specific request was supposed to be blocked or not. The GFW also uses DPI, so if they can identify our protocol and they are willing to pay the cost of blocking whoever we fate share with (no one now?), then they can block us
+   * _surveillance_: the government is actively opposed to censorship measurement, but their strategy seems to be targeted at high profile people rather than "needle in the haystack" analysis of the GFW logs.
+   * _experimenters_: the government goes to some length to block censorship, but they don't seem to care enough to infiltrate organizations. We are more likely to have a careless collaborator than an infiltrator.
+
+
 * Pakistan:
    * _political_: government doesn't care if users measure censorship
    * _technical_: government uses ad-hoc approach, but effective approach to censorship. If they wanted to block the system, they could block the entire site. I don't remember what technical approaches they use for censorship.
