@@ -2,6 +2,19 @@
 
 In order to determine what security properties are necessary, we need to define a threat model. To do this, we are going to list a variety of example threats and coalesce these examples into the threat model for our system.
 
+### Who are we defending against?
+
+ * censors
+    * How do we ensure that the censor can't interfere with our measurements?
+    * The only potentially harm here is bad measurements
+ * surveillance apparatus
+    * How do we ensure that the surveillance apparatus can't identify our vantage points?
+    * How do we ensure that the surveillance apparatus can't show that the vantage point is measuring censorship? (this is subtly different from the previous point because we are slightly relaxing the problem and letting the surveillance apparatus potentially identify the user, but we prevent them from being able to prove anything)
+    * The potential harm here is harm to users, i.e. getting disappeared.
+ * experimenters (willfully or not)
+    * How do we ensure that collaborators don't allow the censor to perturb their measurements? (we answer this with default measurement primitives that are robust to censorship)
+    * How do we ensure that collaborators don't allow the surveillance apparatus to identify users? (Maker should prevent most careless problems here, but if the experiment collaborates with the surveillance apparatus, (i.e. send GET requests for a page owned by the surviellance people), there is very little we can do here.)
+
 ### Example Attacks/ Censors
 I don't have a great grasp of how governments view censorship measurements, so what I have written below is probably wrong. Hopefully the technical elements are correct, but please update the political and technical elements as needed.
 
