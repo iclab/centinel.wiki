@@ -20,14 +20,15 @@ I don't have a great grasp of how governments view censorship measurements, so w
 
 Also, is there an updated site that has info about the capabilities of different censors? I know that the ONI is over, but are their measurements recent enough to be applicable?
 
-* China:
-   * _censorship_: government is likely to actively try to stop/perturb censorship measurement. The Great Firewall (GFW) is already difficult to measure because a) they use RSTs for blocking and b) they retain some state from previous connections so it can be difficult to tell whether a specific request was supposed to be blocked or not. The GFW also uses DPI, so if they can identify our protocol and they are willing to pay the cost of blocking whoever we fate share with (no one now?), then they can block us
-   * _surveillance_: the government is actively opposed to censorship measurement, but their strategy seems to be targeted at high profile people rather than "needle in the haystack" analysis of the GFW logs.
-   * _experimenters_: the government goes to some length to block censorship, but they don't seem to care enough to infiltrate organizations. We are more likely to have a careless collaborator than an infiltrator.
+* **China**:
+   * **censorship**: *high risk* government is likely to actively try to stop/perturb censorship measurement. The Great Firewall (GFW) is already difficult to measure because a) they use RSTs for blocking and b) they retain some state from previous connections so it can be difficult to tell whether a specific request was supposed to be blocked or not. The GFW also uses DPI, so if they can identify our protocol and they are willing to pay the cost of blocking whoever we fate share with (no one now?), then they can block us
+   * **surveillance**: *moderate risk* the government is actively opposed to censorship measurement, but their strategy seems to be targeted at high profile people rather than "needle in the haystack" analysis of the GFW logs.
+   * **experimenters**: *low risk* the government goes to some length to block censorship, but they don't seem to care enough to infiltrate organizations. We are more likely to have a careless collaborator than an infiltrator.
 
-* [Pakistan](https://opennet.net/research/profiles/pakistan)
-   * _censorship_: censorship seems to vary by ISP
-   * _surveillance_: the government seems to have the ability to surveil users, but they generally don't seem to care if people measure Internet censorship.
+* [**Pakistan**](https://opennet.net/research/profiles/pakistan)
+   * **censorship**: *low to moderate risk* censorship seems to vary by ISP
+   * **surveillance**: *low risk* the government seems to have the ability to surveil users, but they generally don't seem to care if people measure Internet censorship.
+   * **experimenters**: *low to no risk*
 
 ### Centinel Threat Model
 This will definitely change, so feel free to edit this.
