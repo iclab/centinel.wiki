@@ -36,7 +36,7 @@ Also, is there an updated site that has info about the capabilities of different
    * **Content based attacks**- if the censor can create their own experiment, they could ship content that uniquely identifies the user. This could be header like "X-This-is-a-Centinel-user" or something more subtle, like a base64 nonce for the DPI box to look out for.
 
 ### Centinel Threat Model
-This will definitely change, so feel free to edit this.
+Our threat model will answer the following questions. We may include a concept of varying risk per user, so the threat model would change per user, but our system needs to be able to handle the most aggressive threat model.
 
 * **censorship**
    * What can the censor see? (i.e. use DPI, store 3 packets of state, etc.)
