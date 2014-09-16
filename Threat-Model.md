@@ -30,8 +30,24 @@ Also, is there an updated site that has info about the capabilities of different
    * **surveillance**: *low risk* the government seems to have the ability to surveil users, but they generally don't seem to care if people measure Internet censorship.
    * **experimenters**: *low to no risk*
 
+* **Rogue Experimenters**: here are some potential attacks if the censor/surveillance apparatus tries to run measurements through our platform
+   * **Destination-based attacks**- the censor forces the vantage point/user to connect to a unique URL that they control. This enables them to identify users of the tool/ vantage points.
+   * **Metadata based attacks**-if experiments connect to a very improbable/ unique set of sites, then the censor could identify users of the tool/vantage points by finding users who have connected to all sites. For example, if we test amnesty.org, bbc.com, and whitehouse.gov on each device and it is very improbable for a user to visit any of these sites, the censor may be able to fingerprint any user who connects to all of these sites as a Centinel user. Allowing arbitrary experimenters makes this worse because the censor gets to control part of the list so they can pick many improbable sites for their country.
+   * **Content based attacks**- if the censor can create their own experiment, they could ship content that uniquely identifies the user. This could be header like "X-This-is-a-Centinel-user" or something more subtle, like a base64 nonce for the DPI box to look out for.
+
 ### Centinel Threat Model
 This will definitely change, so feel free to edit this.
 
-* _complexity theory bounds_: using complexity theory, we can bound our censor in terms of some theoretical limit of space or computation
+* **censorship**
+   * What can the censor see? (i.e. use DPI, store 3 packets of state, etc.)
+   * How can the censor modify traffic? (i.e. in-path machine that can rewrite packets or on-path machine that has to inject packets)
+   * Is there certain traffic that the censor can't or won't scan? (fate sharing)
+* **surveillance**
+   * What can the surveillance apparatus see? (i.e. do they have different vantage points than the censor)
+   * What can the surveillance apparatus store? (i.e. can the surveillance apparatus store full take or just metadata)
+   * What does the surveillance apparatus care about? (both at the machine, i.e. incomplete or error transactions, and at the policy level, i.e. don't care what malware does)
+* **experimenters**
+   * Do we want to address the possibility of a rogue experimenter? (i.e. a GFW operator creates a censorship experiment to identify users)
+   * Do we want to restrict what experimenters can do? This is an important question not only in terms of the content of traffic but also the destination. Unlike the other cases, we control what the experimenter is capable of. Perhaps the experimenter attacks make the most sense in the context of examples.
+
 
