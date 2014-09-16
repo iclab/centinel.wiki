@@ -25,10 +25,9 @@ Also, is there an updated site that has info about the capabilities of different
    * _surveillance_: the government is actively opposed to censorship measurement, but their strategy seems to be targeted at high profile people rather than "needle in the haystack" analysis of the GFW logs.
    * _experimenters_: the government goes to some length to block censorship, but they don't seem to care enough to infiltrate organizations. We are more likely to have a careless collaborator than an infiltrator.
 
-
-* Pakistan:
-   * _political_: government doesn't care if users measure censorship
-   * _technical_: government uses ad-hoc approach, but effective approach to censorship. If they wanted to block the system, they could block the entire site. I don't remember what technical approaches they use for censorship.
+* [Pakistan](https://opennet.net/research/profiles/pakistan)
+   * _censorship_: censorship seems to vary by ISP
+   * _surveillance_: the government seems to have the ability to surveil users, but they generally don't seem to care if people measure Internet censorship.
 
 ### Centinel Threat Model
 This will definitely change, so feel free to edit this.
