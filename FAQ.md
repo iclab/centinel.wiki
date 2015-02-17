@@ -12,3 +12,9 @@ Once you have given your informed consent, Centinel will start sending results b
 3. How do I give my informed consent?
 
     After installing Centinel, run `$ centinel --sync`. Doing so will have Centinel create a username and a password and register with the server. After that, run `$ centinel --informed-consent`. It will give you a URL that you should copy and paste in your browser's address bar. Follow the on-screen instructions in your browser to complete the informed consent process. Once finished, you will be notified if the process has finished successfully.
+
+4. How do I run my own experiments?
+
+    After installing and running Centinel for the first time, a folder will be created at `~/.centinel` containing experiment sources and scheduler folder, experiment data files folder, Centinel configuration files, and results folder.
+You can install your own experiments by copying source files into `~/.centinel/experiments` and placing your experiment data files in `~/.centinel/data`.
+When you run `centinel` (without arguments), it will run all of the experiments according to `scheduler.info`. If an experiment is not mentioned in `scheduler.info`, it will be run every time Centinel is run.
