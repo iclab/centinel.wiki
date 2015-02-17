@@ -67,6 +67,12 @@ You can add individual files to your commit by running:
 git add [changed/added file name]
 ```
 
+**Important**:
+
+***You should never run `git add *`!*** This is very likely to add unnecessary and unwanted files and garbage to your commit that might end up in the repository.
+
+***Pull requests containing garbage will be closed.***
+
 You can commit by running:
 
 ```
