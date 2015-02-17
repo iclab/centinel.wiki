@@ -1,9 +1,9 @@
 ### How to write a Python Experiment
 
 A Python experiment has to contain a class derived from the Experiment class, imported from centinel.experiment package. The name of the experiment is a class variable named "name". This variable should be the same as the name of the file. An experiment name is expected to be unique.
-Python experiments should be placed in ~/.centinel/custom_experiments.
+Python experiments should be placed in ~/.centinel/experiments.
 
-The input file (plain text, can be a simple list of URLs) should be placed in ~/.centinel/custom_experiments_data
+The input file (plain text, can be a simple list of URLs) should be placed in ~/.centinel/data
 
 ###Example Python Test
 
