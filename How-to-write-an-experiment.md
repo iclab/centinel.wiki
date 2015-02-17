@@ -5,6 +5,8 @@ Python experiments should be placed in ~/.centinel/experiments.
 
 The input file (plain text, can be a simple list of URLs) should be placed in ~/.centinel/data
 
+When you run `centinel` (without arguments), it will run all of the experiments according to `scheduler.info`. If an experiment is not mentioned in `scheduler.info`, it will be run every time Centinel is run.
+
 ###Example Python Test
 
     import os
