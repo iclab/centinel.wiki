@@ -16,6 +16,7 @@ Once you have given your informed consent, Centinel will start sending results b
 4. How do I run my own experiments?
 
     After installing and running Centinel for the first time, a folder will be created at `~/.centinel` containing experiment sources and scheduler folder, experiment data files folder, Centinel configuration files, and results folder.
+Refer to this page on how to create your own experiments: https://github.com/iclab/centinel/wiki/How-to-write-an-experiment-and-run-it-in-Centinel
 You can install your own experiments by copying source files into `~/.centinel/experiments` and placing your experiment data files in `~/.centinel/data`. 
 When you run `centinel` (without arguments), it will run all of the experiments according to `scheduler.info`. 
 If an experiment is not mentioned in `scheduler.info`, it will be run every time Centinel is run.
