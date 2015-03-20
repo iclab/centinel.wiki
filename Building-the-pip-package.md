@@ -21,3 +21,5 @@ centinel-dev --sync
 
 If everything works correctly and the results are uploaded, then everything is gravy and the package is ok.
 4. Upload the package to PyPI with `twine upload dist/*`. You will also need our account credentials and have installed twine (this lets us upload over HTTPS)
+
+Note: always update the version in the `master` branch instead of `dev`. This will save you some headache when rebasing (otherwise you'll encounter one conflict per version bump for `setup.py` and `centinel/__init__.py`).
