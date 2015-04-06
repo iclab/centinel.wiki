@@ -7,7 +7,7 @@ For now, Sathya and Ben will build the packages as needed. However, if you do ne
 1. Checkout the dev branch and pull all of the changes from the master branch in git with
 `git fetch origin; git checkout dev; git pull --rebase origin master`
 1. Update the version number in the dev branch (make sure you would also send iclab/centinel a pull request with the new distro version after you build (but don't commit to dev-> create a feature branch on your fork))
-2. Build the package locally with `python setup.py sdist bdist_egg` (this builds a source distribution (tar archive) and a binary distribution (egg))
+2. Build the package locally with `python setup.py sdist bdist_egg` (this builds a source distribution (tar archive) and a binary distribution (egg)). This build doesn't include any experiments in the package.
 3. Test that the package works by copying the package to a VM, extracting it, installing it, and testing it. This might look something like
 
 ```
