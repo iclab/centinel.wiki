@@ -37,5 +37,5 @@ In order to schedule an experiment, it should be a dictionary entry in the root 
 
 ### Optional parameters
 
-`python_exps` is a dictionary of all python test files that should be run for this scheduler entry. It is a dictionary containing `input_files` (optional, defaults to class-specified filenames), which is a list of input files, and `params` (also optional) which is a dictionary containing parameters that are to be passed to the experiments.
-If `python_exps` is not specified, the client will try to load a pyhton file named as the entry name (e.g. `global_baseline.py` here)
+`python_exps` is a dictionary of all python experiments that should be run for this scheduler entry. It is a dictionary with experiment name as the key (`name = "http_request"`, and *not* `http.py`), containing `input_files` (optional, defaults to class-specified filenames), which is a list of input files, and `params` (also optional) which is a dictionary containing parameters that are to be passed to the experiments.
+If `python_exps` is not specified, the client will try to load a pyhton experiment named as the entry name (e.g. `global_baseline` here)
