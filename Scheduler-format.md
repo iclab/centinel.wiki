@@ -7,7 +7,7 @@ In order to schedule an experiment, it should be a dictionary entry in the root 
 
 ```
 {
-  "global_baseline": {
+  "global_test": {
     "frequency": 3600,
     "python_exps": {
       "baseline": {
