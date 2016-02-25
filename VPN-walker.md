@@ -29,7 +29,7 @@ Steps to initiate and use VPN walker:
 ## Multiple walker support
 Our walker also supports working with other walkers concurrently. Here is how:
 
-1. Create multiple VMs to be the walker, and they must share a path that has walking folder in it;
+1. Create multiple VMs to be the walker, and they must share a path that has walking folder in it. We are going to release a vagrant box, which is a minimal VM image that contains the centinel repository and all dependencies. Using this box to create multiple VMs would be very easy. We will put the link to box in this page as soon as it is available;
 2. Create enough auth files for each VM. You might be able to reuse the same username/password. Check how many concurrent connections your VPN provider allows for one account;
 3. Add new arguments to each walker, for example:
 
