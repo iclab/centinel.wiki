@@ -1,0 +1,1 @@
+Centinel client supports connecting to all endpoints of several VPN providers and launch experiment for each endpoint. This page illustrates the usage of our VPN walker.
