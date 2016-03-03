@@ -1,5 +1,5 @@
 ## Introduction
-We built a vagrant box ([introduction] (https://www.vagrantup.com/docs/boxes.html)), which is a minimal virtual machine image with all dependencies installed to help users to conveniently create a VirtualBox VM and run centinel experiment inside. It is also a breeze to bring up as many VMs as you want to run as parallel VPN walkers.
+We built a vagrant box ([introduction] (https://www.vagrantup.com/docs/boxes.html)), which is a minimal virtual machine image with all dependencies installed to help users to conveniently create a VirtualBox VM and run centinel experiment in it. It is also a breeze to bring up as many VMs as you want to run as parallel VPN walkers.
 
 We hope this could save you sometime to get started if your are interested in centinel and is willing to try it without too much trouble. This is much easier than installing all dependencies manually.
 
