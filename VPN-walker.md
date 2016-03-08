@@ -7,6 +7,11 @@ There are several more python libraries that need to be installed in addition to
         $ sudo apt-get install openvpn
         $ sudo pip install BeautifulSoup M2Crypto httplib2
 
+For recent RedHat distributions, you need to explicitly allow openvpn to use MD5 to verify certificate:
+
+        $ sudo echo "OPENSSL_ENABLE_MD5_VERIFY=1" >> /etc/environment
+        $ source /etc/environment
+
 ## Usage
 Steps to initiate and use VPN walker:
 
