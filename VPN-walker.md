@@ -5,7 +5,7 @@ Centinel client supports walking through all endpoints of a VPN provider and lau
 There are several more python libraries that need to be installed in addition to what is required for centinel client:
 
         $ sudo apt-get install openvpn
-        $ sudo pip install BeautifulSoup M2Crypto httplib2
+        $ sudo pip install BeautifulSoup M2Crypto httplib2 dnspython
 
 For recent RedHat distributions, you need to explicitly allow openvpn to use MD5 to verify certificate:
 
