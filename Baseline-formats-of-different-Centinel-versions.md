@@ -139,7 +139,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 ```
 
 ## Centinel 0.1.5.4.1
-`centinel_version` has been added to `meta`.
+`centinel_version` has been added to `meta`. Furthermore, the traceroute format has also changed.
 ```
 {
   "meta": {
@@ -156,7 +156,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
   "baseline": [
     {
       "tls": {
-        "www.wmx.md:443": {
+        "www.somewebsite.com:443": {
           "cert": "",
           "fingerprint": ""
         }
@@ -242,5 +242,137 @@ The following sample belongs to centinel versions prior to 0.1.5.4
       }
     }
   ]
-}```
+}
+```
       
+## Centinel 0.1.5.4.2
+```
+{
+  "meta": {
+    "as_number": "0",
+    "server_time": "time",
+    "ip": "1.2.3.0/24",
+    "schedule_name": "schedule name",
+    "as_owner": "AS0 AS Name",
+    "centinel_version": "0.1.5.4.2",
+    "country": "Alpha2 Code of Country",
+    "client_time": "time",
+    "time_taken": 795.380704
+  },
+  "baseline": [
+    {
+      "tls": {
+        "www.somewebsite.com:443": {
+          "cert": "",
+          "fingerprint": ""
+        }
+       },
+      "total_time": 795.3721878528595,
+      "http": {
+        "somewebsite.com": {
+          "request": {
+            "headers": {
+              "user-Agent": "Mozilla/5.0 (compatible, MSIE 11, Windows NT 6.3; Trident/7.0; rv:11.0) like Gecko"
+            },
+            "path": "/",
+            "host": "somewebsite.com",
+            "method": "GET",
+            "ssl": false
+          },
+          "response": {
+            "status": 200,
+            "headers": {
+            },
+            "reason": "OK",
+            "body": ""
+          }
+        }
+      },
+      "file_name": "file.csv",
+      "file_metadata": {},
+      "file_comments": [],
+      "traceroute.udp": {
+        "somewebsite.com": {
+          "error": "",
+          "method": "udp",
+          "dest_name": "somewebsite.com"
+        },
+        "someotherwebsite.com": {
+          "dest_name": "someotherwebsite.com",
+          "hops": [
+            {
+              "index": 1,
+              "asn": null,
+              "probes": [
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "1.2.3.4",
+                  "rtt": 0.575
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "1.2.3.4",
+                  "rtt": null
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "1.2.3.4",
+                  "rtt": null
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "asn": null,
+              "probes": [
+                {
+                  "anno": "",
+                  "ip": "2.3.4.5",
+                  "name": "2.3.4.5",
+                  "rtt": 6.663
+                },
+                {
+                  "anno": "",
+                  "ip": "2.3.4.5",
+                  "name": "2.3.4.5",
+                  "rtt": 6.604
+                },
+                {
+                  "anno": "",
+                  "ip": "2.3.4.5",
+                  "name": "2.3.4.5",
+                  "rtt": 6.897
+                }
+              ]
+            }
+          ],
+          "forcefully_terminated": true,
+          "time_elapsed": 60,
+          "method": "udp",
+          "dest_ip": "4.5.6.7"
+        }
+      },
+      "dns": {
+        "somewebsite.com": {
+          "domain": "somewebsite.com",
+          "response2": null,
+          "response1": "",
+          "request": "",
+          "response1-ips": [
+            "1.2.3.4"
+          ],
+          "nameserver": "8.8.8.8"
+        }
+      },
+      "url_metadata": {
+        "somewebsite.com": {
+          "rank": "470"
+        }
+      }
+    }
+  ]
+}
+```
