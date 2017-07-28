@@ -405,4 +405,16 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 }
 ```
 
-## Centinel 
+## Centinel 1.5.5.1
+The only difference between this version and 1.5.5 is the url_metadata which is as follows:
+```
+      "url_metadata": {
+        "http://www.somewebsite.com": {
+          "category_code": "some code",
+          "notes": "",
+          "source": "some source",
+          "date_added": "time",
+          "category_description": "Desc for Category"
+        }
+      }
+```
