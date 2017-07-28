@@ -8,7 +8,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
   "meta": {
     "as_number": "1",
     "server_time": "time",
-    "ip": "1.2.3.4/24",
+    "ip": "1.2.3.0/24",
     "schedule_name": "text",
     "as_owner": "AS1111 AS Name",
     "country": "Alpha2 Code of Country",
