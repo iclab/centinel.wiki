@@ -452,13 +452,21 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
 ```
 
 ## Centinel 1.5.6.3
-The only difference between this version the other 1.5.6 series is the url_metadata
+The only differences between this version and the other 1.5.6 series is the fields in `url_metadata` and the addition of `tcp_connect`
 ```
+     "tcp_connect": {
+        "somewebsite.com:17613": {
+          "ip": "1.2.3.4",
+          "host": "somewebsite.com",
+          "port": number,
+          "success": "true",
+          "time": "97"
+        },
       "url_metadata": {
         "somewebsite.com:17613": {
           "protocol": "some protocol",
           "nickname": "nickname"
-        },
+        }
 ```
 
 ## Centinel 1.5.7
