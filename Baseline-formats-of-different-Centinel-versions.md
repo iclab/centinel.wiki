@@ -17,7 +17,16 @@ The following sample belongs to centinel versions prior to 0.1.5.4
   },
   "baseline": [
     {
-      "tls": {},
+      "tls": {
+        "www.somewebsite.com:443": {
+          "cert": "",
+          "fingerprint": ""
+        },
+        "www.someotherwebsite.com:443": {
+          "tls_error": "",
+          "fingerprint_error": ""
+        }
+       }
       "total_time": 1.1
       "http": {
           "http://www.somewebsite.com": {
