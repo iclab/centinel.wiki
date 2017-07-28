@@ -452,21 +452,123 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
 ```
 
 ## Centinel 1.5.6.3
-The only differences between this version and the other 1.5.6 series is the fields in `url_metadata` and the addition of `tcp_connect`
 ```
-     "tcp_connect": {
+
+{
+  "meta_exception": "",
+  "meta": {
+    "as_number": "0",
+    "server_time": "time",
+    "ip": "1.2.3.0/24",
+    "schedule_name": "schedule name",
+    "as_owner": "AS0 AS Name",
+    "vpn_provider": "provider",
+    "centinel_version": "0.1.5.6.3",
+    "country": "US",
+    "client_time": "time",
+    "time_taken": 162.69669
+  },
+  "baseline": [
+    {
+      "tls": {
+        "somewebsite.com:443": {
+          "tls_error": "timed out",
+          "fingerprint_error": null
+        },
+        "someotherwebsite.com:443": {
+          "cert": "",
+          "fingerprint": "d79f076110b39293e349ac89845b0380c19e2f8b"
+        }
+      },
+      "tcp_connect": {
         "somewebsite.com:17613": {
           "ip": "1.2.3.4",
           "host": "somewebsite.com",
-          "port": number,
+          "port": 17613,
           "success": "true",
           "time": "97"
         },
+        "someotherwebsite.com:26919": {
+          "ip": "2.3.4.5",
+          "host": "someotherwebsite.com",
+          "time": "5002",
+          "port": 26919,
+          "failure": "timed out"
+        }
+      },
+      "http": {
+        "somewebsite.com:17613": {
+          "request": {
+            "ssl": false,
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US) AppleWebKit/533.1 (KHTML, like Gecko) Maxthon/3.0.8.2 Safari/533.1"
+            },
+            "host": "somewebsite.com",
+            "path": "/",
+            "port": "17613"
+          },
+          "redirect_count": 0,
+          "redirect_loop": false,
+          "full_url": "somewebsite.com:17613",
+          "response": {
+            "failure": "(28, 'Operation timed out after 10000 milliseconds with 0 bytes received')"
+          }
+        }
+      },
+      "file_name": "file.csv",
+      "file_metadata": {},
+      "file_comments": [],
+      "dns": {
+        "somewebsite.com": [
+          {
+            "domain": "somewebsite.com",
+            "response2": null,
+            "response1": "",
+            "request": "",
+            "response1-ips": [
+              "1.2.3.4"
+            ],
+            "nameserver": "8.8.8.8"
+          }
+        ]
+      },
+      "total_time": 154.65991115570068,
       "url_metadata": {
         "somewebsite.com:17613": {
-          "protocol": "some protocol",
+          "protocol": "protocol",
           "nickname": "nickname"
         }
+      },
+      "traceroute.tcp": {
+        "somewebsite.com": {
+          "dest_name": "somewebsite.com",
+          "hops": [
+            {
+              "index": 1,
+              "asn": null,
+              "probes": [
+                {
+                  "anno": "",
+                  "ip": null,
+                  "name": null,
+                  "rtt": null
+                },
+                {
+                  "anno": "",
+                  "ip": null,
+                  "name": null,
+                  "rtt": null
+                },
+                {
+                  "anno": "",
+                  "ip": null,
+                  "name": null,
+                  "rtt": null
+                }
+              ]
+            }
+  ]
+}
 ```
-
 ## Centinel 1.5.7
