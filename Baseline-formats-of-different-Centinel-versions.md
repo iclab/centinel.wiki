@@ -26,8 +26,8 @@ The following sample belongs to centinel versions prior to 0.1.5.4
           "tls_error": "",
           "fingerprint_error": ""
         }
-       }
-      "total_time": 1.1
+       },
+      "total_time": 1.1,
       "http": {
           "http://www.somewebsite.com": {
           "redirects": {
@@ -180,7 +180,34 @@ The following sample belongs to centinel versions prior to 0.1.5.4
             "reason": "OK",
             "body": ""
           }
-        }       
+        },
+        "someotherwebsite.com": {
+          "redirects": {
+            "0": {
+              "path": "/",
+              "host": "someotherwebsite.com",
+              "response": {
+                "status": 200,
+                "headers": {
+                },
+                "reason": "Moved",
+                "body": ""
+              }
+            }
+          },
+          "request": {
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US) AppleWebKit/533.1 (KHTML, like Gecko) Maxthon/3.0.8.2 Safari/533.1"
+            },
+            "path": "/",
+            "host": "someotherwebsite.com",
+            "method": "GET",
+            "ssl": false
+          },
+          "response": {
+            "failure": "(6, 'Could not resolve host: ')"
+          }
+        }    
       },
       "file_name": "file.csv",
       "file_metadata": {},
@@ -245,7 +272,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 }
 ```
       
-## Centinel 0.1.5.4.2
+## Centinel 0.1.5.4.2 and 0.1.5.5
 ```
 {
   "meta": {
@@ -257,7 +284,8 @@ The following sample belongs to centinel versions prior to 0.1.5.4
     "centinel_version": "0.1.5.4.2",
     "country": "Alpha2 Code of Country",
     "client_time": "time",
-    "time_taken": 795.380704
+    "time_taken": 795.380704,
+    "asn_error": ""
   },
   "baseline": [
     {
@@ -376,3 +404,5 @@ The following sample belongs to centinel versions prior to 0.1.5.4
   ]
 }
 ```
+
+## Centinel 
