@@ -5,6 +5,7 @@ Different versions of centinel save different formats of baseline json files. In
 The following sample belongs to centinel versions prior to 0.1.5.4
 ```
 {
+  "meta_exception": "",
   "meta": {
     "as_number": "1",
     "server_time": "time",
@@ -142,6 +143,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 `centinel_version` has been added to `meta`. Furthermore, the traceroute format has also changed.
 ```
 {
+  "meta_exception": "",
   "meta": {
     "as_number": "0",
     "server_time": "time",
@@ -272,9 +274,10 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 }
 ```
       
-## Centinel 0.1.5.4.2 and 0.1.5.5
+## Centinel 0.1.5.4.2 and 0.1.5.5 and 1.5.6.1
 ```
 {
+  "meta_exception": "",
   "meta": {
     "as_number": "0",
     "server_time": "time",
@@ -405,7 +408,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 }
 ```
 
-## Centinel 1.5.5.1
+## Centinel 1.5.5.1 and 1.5.6.2
 The only difference between this version and 1.5.5 is the url_metadata which is as follows:
 ```
       "url_metadata": {
@@ -417,4 +420,14 @@ The only difference between this version and 1.5.5 is the url_metadata which is 
           "category_description": "Desc for Category"
         }
       }
+```
+
+## Centinel 1.5.6.3
+The only difference between this version the other 1.5.6 series is the url_metadata
+```
+"url_metadata": {
+        "somewebsite.com:17613": {
+          "protocol": "some protocol",
+          "nickname": "nickname"
+        },
 ```
