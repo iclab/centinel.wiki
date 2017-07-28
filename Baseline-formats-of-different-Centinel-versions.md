@@ -568,7 +568,14 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
                 }
               ]
             }
-  ]
+          ],
+          "forcefully_terminated": false,
+          "time_elapsed": 0,
+          "method": "tcp",
+          "dest_ip": "198.245.60.50"
+        }
+     }
+]
 }
 ```
 ## Centinel 1.5.7
