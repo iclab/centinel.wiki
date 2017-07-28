@@ -140,7 +140,7 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 
 ## Centinel 0.1.5.4.1
 `centinel_version` has been added to `meta`.
-
+```
 {
   "meta": {
     "as_number": "0",
@@ -242,5 +242,5 @@ The following sample belongs to centinel versions prior to 0.1.5.4
       }
     }
   ]
-}
+}```
       
