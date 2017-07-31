@@ -631,9 +631,53 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
                     "response": {
                         "failure": "(7, 'Failed to connect to somewebsite.com port 80: Connection timed out')"
                     }
-                }
+                },
+   "http://www.someotherwebsite.com/": {
+          "redirects": {
+            "0": {
+              "request": {
+                "ssl": false,
+                "method": "GET",
+                "headers": {
+                  "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_3) AppleWebKit/537.75.14 (KHTML, like Gecko) Version/7.0.3 Safari/7046A194A"
+                },
+                "host": "www.someotherwebsite.com",
+                "path": "/",
+                "port": 80
+              },
+              "full_url": "http://www.someotherwebsite.com/",
+              "response": {
+                "status": 200,
+                "headers": {
+                },
+                "reason": "Moved",
+                "body": ""
+              }
+            },
+            "1": {
+              "request": {
+                "path": "/index.html",
+                "host": "www.someotherwebsite.com",
+                "port": 80,
+                "method": "GET",
+                "ssl": false
+              },
+              "full_url": "http://www.someotherwebsite.com/index.html",
+              "response": {
+                "status": 200,
+                "headers": {
+                },
+                "reason": "OK",
+                "body": ""
+              }
+            }
+          },
+          "redirect_loop": false,
+          "redirect_count": 1,
+          "full_url": "http://www.someotherwebsite.com/index.html"
+        }
     },
-            "file_name": "alexa500.csv",
+            "file_name": "file.csv",
             "file_metadata": {
                 
             },
