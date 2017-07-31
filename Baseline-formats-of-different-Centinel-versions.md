@@ -581,138 +581,189 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
 ## Centinel 1.5.7
 ```
 {
-    "meta": {
-        "as_number": "0",
-        "server_time": "time",
-        "ip": "1.2.3.0/24",
-        "schedule_name": "schedule name",
-        "as_owner": "AS0 AS Owner",
-        "vpn_provider": "provider",
-        "centinel_version": "0.1.5.7",
-        "country": "Alpha2 Country Code",
-        "client_time": "time",
-        "time_taken": 997.066736
-    },
-    "baseline": [
-        {
-            "tls": {
-                "somewebsite.com:443": {
-                    "tls_error": "timed out",
-                    "fingerprint_error": null
-                },
-                "someotherwebsite.com:443": {
-                    "cert": "",
-                    "fingerprint": ""
-                }
-    },
-            "tcp_connect": {
-                "somewebsite.com:80": {
-                    "ip": "1.2.3.4",
-                    "host": "somewebsite.com",
-                    "time": "13011",
-                    "port": 80,
-                    "failure": "timed out"
-                }            
-    },
-            "http": {
-                "somewebsite.com": {
-                    "request": {
-                        "ssl": false,
-                        "method": "GET",
-                        "headers": {
-                        },
-                        "host": "somewebsite.com",
-                        "path": "/",
-                        "port": 80
-                    },
-                    "redirect_count": 0,
-                    "redirect_loop": false,
-                    "full_url": "somewebsite.com",
-                    "response": {
-                        "failure": "(7, 'Failed to connect to somewebsite.com port 80: Connection timed out')"
-                    }
-                },
-                "http://www.someotherwebsite.com/": {
-                    "redirects": {
-                      "0": {
-                        "request": {
-                           "ssl": false,
-                           "method": "GET",
-                           "headers": {
-                             "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_3) AppleWebKit/537.75.14 (KHTML, like Gecko) Version/7.0.3 Safari/7046A194A"
-                },
-                           "host": "www.someotherwebsite.com",
-                           "path": "/",
-                           "port": 80
-              },
-                  "full_url": "http://www.someotherwebsite.com/",
-                  "response": {
-                    "status": 200,
-                    "headers": {
-                    },
-                    "reason": "Moved",
-                    "body": ""
-                  }
-                },
-                   "1": {
-                     "request": {
-                       "path": "/index.html",
-                       "host": "www.someotherwebsite.com",
-                       "port": 80,
-                       "method": "GET",
-                       "ssl": false
-                  },
-                   "full_url": "http://www.someotherwebsite.com/index.html",
-                   "response": {
-                      "status": 200,
-                      "headers": {
-                      },
-                      "reason": "OK",
-                      "body": ""
-                  }
-                }
-              },
-              "redirect_loop": false,
-              "redirect_count": 1,
-              "full_url": "http://www.someotherwebsite.com/index.html"
-            }
-        },
-            "file_name": "file.csv",
-            "file_metadata": {
-                
-            },
-            "file_comments": [
-            ],
-            "dns": {
-                "somewebsite.com": [
-                    {
-                        "domain": "somewebsite.com",
-                        "request": "",
-                        "nameserver": "8.8.8.8",
-                        "response1": null
-                    },
-                    {
-                        "domain": "somewebsite.com",
-                        "request": "",
-                        "nameserver": "4.4.4.4",
-                        "response1": null
-                    },
-                    {
-                        "domain": "somewebsite.com",
-                        "request": "",
-                        "nameserver": "127.0.0.1",
-                        "response1": null
-                    }
-                ]
-            },
-            "total_time": 977.490072965622,
-            "url_metadata": {
-                "somewebsite.com": {
-                    "rank": "111"
-                }
-            }
+  "meta": {
+    "as_number": "0",
+    "server_time": "time",
+    "ip": "1.2.3.0/24",
+    "schedule_name": "schedule name",
+    "as_owner": "AS0 AS Owner",
+    "vpn_provider": "provider",
+    "centinel_version": "0.1.5.7",
+    "country": "Alpha2 Country Code",
+    "client_time": "time",
+    "time_taken": 3355.795091
+  },
+  "baseline": [
+    {
+      "tls": {
+        "www.somewebsite.com:443": {
+          "cert": "",
+          "fingerprint": ""
         }
-    ]
+      },
+      "tcp_connect": {
+        "somewebsite.com:80": {
+          "ip": "1.2.3.4",
+          "host": "somwebsite.com",
+          "port": 80,
+          "success": "true",
+          "time": "1239"
+        }
+      },
+      "http": {
+        "http://somewebsite.com/": {
+          "redirects": {
+            "0": {
+              "request": {
+                "ssl": false,
+                "method": "GET",
+                "headers": {
+                  "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_3) AppleWebKit/537.75.14 (KHTML, like Gecko) Version/7.0.3 Safari/7046A194A"
+                },
+                "host": "ultrasurf.us",
+                "path": "/",
+                "port": 80
+              },
+              "full_url": "http://somewebsite.com/",
+              "response": {
+                "status": 200,
+                "headers": {
+                },
+                "reason": "Moved",
+                "body": ""
+              }
+            },
+            "1": {
+              "request": {
+                "path": "/",
+                "host": "somewebsite.com",
+                "port": 443,
+                "method": "GET",
+                "ssl": true
+              },
+              "full_url": "https://somewebsite.com/",
+              "response": {
+                "status": 200,
+                "headers": {
+                },
+                "reason": "OK",
+                "body": ""
+              }
+            }
+          },
+          "redirect_loop": false,
+          "redirect_count": 1,
+          "full_url": "https://somewebsite.com/"
+        }
+      },
+      "file_name": "file.csv",
+      "file_metadata": {},
+      "file_comments": [],
+      "dns": {
+        "www.somewebsite.com": [
+          {
+            "domain": "www.somewebsite.com",
+            "response2": null,
+            "response1": "",
+            "request": "",
+            "response1-ips": [
+              "1.2.3.4",
+              "1.2.3.5",
+              "1.2.3.6"
+            ],
+            "nameserver": "8.8.8.8"
+          },
+          {
+            "domain": "www.somewebsite.com",
+            "request": "",
+            "nameserver": "8.8.4.4.",
+            "response1": null
+          },
+          {
+            "domain": "www.somewebsite.com",
+            "response2": null,
+            "response1": "",
+            "request": "",
+            "response1-ips": [
+              "1.2.3.4",
+              "1.2.3.5",
+              "1.2.3.6"
+            ],
+            "nameserver": "8.8.8.8"
+          }
+        ]
+      },
+      "total_time": 3269.9958488941193,
+      "url_metadata": {
+        "http://somewebsite.com/": {
+          "category_code": "ANON",
+          "secondary_category_code": "",
+          "notes": "",
+          "source": "source",
+          "date_added": "1111-01-11",
+          "subcategory_code": ""
+        }
+      },
+      "traceroute.tcp": {
+        "www.somewebsite.com": {
+          "dest_name": "www.somewebsite.com",
+          "hops": [
+            {
+              "index": 1,
+              "asn": null,
+              "probes": [
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "name",
+                  "rtt": 234.093
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "name",
+                  "rtt": 234.104
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.4",
+                  "name": "name",
+                  "rtt": 234.196
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "asn": null,
+              "probes": [
+                {
+                  "anno": "",
+                  "ip": "1.2.3.5",
+                  "name": "name",
+                  "rtt": 344.378
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.5",
+                  "name": "name",
+                  "rtt": 231.048
+                },
+                {
+                  "anno": "",
+                  "ip": "1.2.3.5",
+                  "name": "name",
+                  "rtt": 231.046
+                }
+              ]
+            }
+          ],
+          "forcefully_terminated": false,
+          "time_elapsed": 7,
+          "method": "tcp",
+          "dest_ip": "1.2.3.5"
+        }
+      }
+    }
+  ]
 }
-
 ```
