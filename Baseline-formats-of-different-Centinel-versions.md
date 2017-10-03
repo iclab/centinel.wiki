@@ -1,5 +1,5 @@
 # Baseline formats
-Different versions of centinel save different formats of baseline json files. In this document we will present these different formats.
+Different versions of centinel save different formats of baseline JSON files. In this document, we will present these different formats.
 
 ## Prior to 0.1.5.4
 The following sample belongs to centinel versions prior to 0.1.5.4
@@ -138,8 +138,6 @@ The following sample belongs to centinel versions prior to 0.1.5.4
 }
 
 ```
-### Attributes 
-
 ## Centinel 0.1.5.4.1
 `centinel_version` has been added to `meta`. Furthermore, the traceroute format has also changed.
 ```
@@ -768,3 +766,113 @@ In some versions of 1.5.5.1 the url_metadata is as follows:
   ]
 }
 ```
+## Attributes
+This section contains notes on the attributes of the baseline files.
+### meta
+This part contains some metadata information about the experiment
+* as_number: The Autonomous System Number for the ISP in which the centinel is run.
+* server_time: The server time when running the centinel.
+* ip: The ip address of the centinel (CIDR version).
+* schedule_name: The name of the schedule that the centinel is running.
+* as_owner: The Autonomous System owner name for the ISP in which the centinel is run.
+* country: The Alpha2 Code for the country in which the centinel is being run.
+* client_time: The client time when running the centinel.
+* time_taken: The time taken to complete an experiment.
+* vpn_provider: The name of the vpn provider that centinel is using.
+* centinel_version: The version of the centinel.
+
+### baseline
+The main experiment which consists of tls, tcp, dns, http, url_metadata and traceroute parts. We also store the filename of the csv we use for our experiment.
+
+### tls
+* cert: The .pem format of the websites certificate.
+* fingerprint: The fingerprint of the certificate.
+* fingerprint_error: The error that occurred when trying to get the fingerprint.
+* tls_error: The error that occurred when trying to get the certificate.
+
+
+### TCP
+* ip: ip address that we try to connect to.
+* host: The hostname we try to connect to.
+* port: The port we use for the connection.
+* success: Indicates the success of the tcp connection.
+* time: The time it takes for the connection to be set up.
+* failure: If failure occurred, what was the reason.
+
+### DNS
+* domain: The domain name we try to resolve.
+* response1: The b64encoded of the first dns response.
+* response2: The b64encode of the second dns response.
+* request: The b64encode of our dns request.
+* nameserver: The ip of the nameserver we used for name resolution.
+* response1-ips: The list of ips returned for the first response.
+* response2-ips: The list of ips returned for the second response.
+
+### traceroute
+* dest_name: The domain we execute traceroute for.
+* method: The method used: TCP/UDP.
+* time_elapsed: Time it took in seconds.
+* dest_ip: The ip address of the destination.
+* forcefully_terminated: true or false.
+* total_hops: Total number of hops.
+* meaningful_hops: ??.
+* unparseable_lines: ??.
+* hops: A list of traceroute hops.
+    * raw: This was available in older version of the centinel ??.
+    * index: The index number of the hop.
+    * asn: The ASN associated with the hop.
+    * probes: A list of 3 probes:
+        * ip: IP address of the probe.
+        * name: The name of the probe.
+        * rtt: The Round-Trip-Time of the probe.
+        * anno: ??
+
+### HTTP without redirect
+* request:
+    * headers: Stores the reques  headers.
+    * host: The host we send an HTTP request to.
+    * method: GET ...
+    * ssl: Indicates if we sent it using SSL.
+    * path: The path part of the hostname.
+    * port: The port used for the connection.
+* full_url: The full url containing the hostname and the path.
+* response:
+    * status: Status code of the HTTP request.
+    * headers: Response header.
+    * reason: (ex: OK/Moved) ???
+    * body: HTML Body of the response or "body.b64".
+    * failure: an Error text.
+### HTTP with redirect
+* redirects:
+A list of redirects.
+    * request:
+        * headers: Stores the requests headers.
+        * host: The host we send an HTTP request to.
+        * method: GET ...
+        * ssl: Indicates if we sent it using SSL.
+        * path: The path part of the hostname.
+        * port: The port used for the connection.
+    * full_url: The full url containing hostname and the path.
+    * response:
+        * status: Status code of the HTTP request.
+        * headers: Response header.
+        * reason: (ex: OK/Moved) ??
+        * body: HTML Body of the response or "body.b64".
+        * failure: an Error text.
+    * redirect_count: The number of redirects.
+    * redirect_loop: Indicates whether a loop has occured in the redirects.
+
+### url_metadata
+This part is different among the different versions of centinel.
+* category_code: Category codes of Citizen lab.
+* secondary_category_code: Category codes of Citizen lab.
+* notes:
+* source: The source of the list. (ex: Citizen Lab)
+* date_added: The date that the url was added to the list.
+* subcategory_code:
+* theme: ??
+* generalStatus: ??
+* urlCategories: ??
+* rank: The rank of the url in alexa.
+* protocol: ??
+* nickname: ??
