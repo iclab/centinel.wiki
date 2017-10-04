@@ -815,17 +815,17 @@ The main experiment which consists of tls, tcp, dns, http, url_metadata and trac
 * dest_ip: The ip address of the destination.
 * forcefully_terminated: true or false.
 * total_hops: Total number of hops.
-* meaningful_hops: ??.
-* unparseable_lines: ??.
+* meaningful_hops: The number of hops that could be parsed correctly.
+* unparseable_lines: lines that could not be parsed in the old parseer.
 * hops: A list of traceroute hops.
-    * raw: This was available in older version of the centinel ??.
+    * raw: This was available in older version of the centinel. older versions of traceroute were parsed with a different parser the parser missed some lines so we kept the raw text.
     * index: The index number of the hop.
     * asn: The ASN associated with the hop.
     * probes: A list of 3 probes:
         * ip: IP address of the probe.
         * name: The name of the probe.
         * rtt: The Round-Trip-Time of the probe.
-        * anno: ??
+        * anno: It shows that waiting for the ICMP "Time exceeded" (TTL expired) message timed out.
 
 ### HTTP without redirect
 * request:
@@ -839,7 +839,7 @@ The main experiment which consists of tls, tcp, dns, http, url_metadata and trac
 * response:
     * status: Status code of the HTTP request.
     * headers: Response header.
-    * reason: (ex: OK/Moved) ???
+    * reason: It’s the reason provided next to the code provided (e.g. 303 Moved Temporarily).
     * body: HTML Body of the response or "body.b64".
     * failure: an Error text.
 ### HTTP with redirect
@@ -856,23 +856,23 @@ A list of redirects.
     * response:
         * status: Status code of the HTTP request.
         * headers: Response header.
-        * reason: (ex: OK/Moved) ??
+        * reason: It’s the reason provided next to the code provided (e.g. 303 Moved Temporarily)
         * body: HTML Body of the response or "body.b64".
         * failure: an Error text.
     * redirect_count: The number of redirects.
     * redirect_loop: Indicates whether a loop has occured in the redirects.
 
 ### url_metadata
-This part is different among the different versions of centinel.
+This part is different among the different versions of centinel and it's metadata provided by CitizenLab.
 * category_code: Category codes of Citizen lab.
 * secondary_category_code: Category codes of Citizen lab.
 * notes:
 * source: The source of the list. (ex: Citizen Lab)
 * date_added: The date that the url was added to the list.
 * subcategory_code:
-* theme: ??
-* generalStatus: ??
-* urlCategories: ??
+* theme: 
+* generalStatus: 
+* urlCategories: 
 * rank: The rank of the url in alexa.
-* protocol: ??
-* nickname: ??
+* protocol: 
+* nickname:
